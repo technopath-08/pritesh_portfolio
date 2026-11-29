@@ -1,0 +1,154 @@
+{
+  "profile": {
+    "monogram": "PD",
+    "name": "Pritesh Kumar Dash",
+    "headline": "Data & Product Analyst • AI/ML Enthusiast",
+    "summary": "Combining an MCA technical foundation with product design instincts, growth marketing experience, and applied ML/DL literacy to turn data signals into user-focused product decisions.",
+    "location": "Bhubaneswar, Odisha",
+    "education": [
+      {
+        "id": "mca",
+        "degree": "Master of Computer Applications (MCA)",
+        "institution": "Siksha 'O' Anusandhan (ITER)",
+        "location": "Bhubaneswar, Odisha"
+      },
+      {
+        "id": "bsc-itm",
+        "degree": "B.Sc. in Information Technology & Management (ITM)",
+        "institution": "Undergraduate Degree",
+        "location": "Odisha"
+      }
+    ],
+    "experience": [
+      {
+        "id": "network-digital-marketer",
+        "role": "Network & Digital Marketer",
+        "period": "Aug 2024 – Sep 2025",
+        "highlights": [
+          "Managed digital outreach, lead funnels, and community growth campaigns.",
+          "Applied audience segmentation, conversion tracking, and customer psychology to optimize engagement."
+        ]
+      }
+    ]
+  },
+  "caseStudies": [
+    {
+      "id": "respiravision",
+      "title": "RespiraVision — Chest Abnormality Detection",
+      "category": "AI / Deep Learning",
+      "status": "Flagship Research",
+      "repoUrl": null,
+      "featured": true,
+      "summary": "Deep learning computer vision system designed to detect and predict thoracic abnormalities from medical chest imaging.",
+      "problem": "Radiological screening faces high cognitive load and diagnostic bottlenecks, requiring transparent AI decision support rather than black-box outputs.",
+      "approach": "Built and evaluated convolutional neural network architectures for multi-class chest pathology detection with visual interpretability.",
+      "tradeoff": "Balanced sensitivity (minimizing missed abnormalities) against false-positive alert fatigue to support clinical trust.",
+      "productInsight": "Designed around human-in-the-loop verification—highlighting visual regions of interest so practitioners can validate predictions quickly.",
+      "stack": [
+        "Python",
+        "Deep Learning",
+        "Computer Vision",
+        "Model Evaluation"
+      ]
+    },
+    {
+      "id": "covid19-prototype",
+      "title": "COVID-19 Detection Prototype",
+      "category": "ML / Healthcare Prototype",
+      "status": "Prototype",
+      "repoUrl": null,
+      "featured": false,
+      "summary": "Early-stage machine learning classification prototype exploring automated screening signals for COVID-19 detection.",
+      "problem": "Explored how rapid predictive modeling could assist preliminary triage workflows using structured diagnostic features and imaging signals.",
+      "approach": "Developed an end-to-end experimental pipeline covering data preprocessing, feature selection, and baseline classifier benchmarking.",
+      "tradeoff": "Prioritized clean validation splits and overfitting prevention on limited early datasets over overly complex architectures.",
+      "productInsight": "Demonstrated the importance of data quality, class-balance handling, and clear confidence thresholds before real-world deployment.",
+      "stack": [
+        "Python",
+        "Machine Learning",
+        "Data Preprocessing",
+        "Classification"
+      ]
+    },
+    {
+      "id": "tactile-journaling-app",
+      "title": "Tactile Digital Journaling App",
+      "category": "Product & UI/UX Design",
+      "status": "UI Archive • Rebuilding",
+      "repoUrl": null,
+      "featured": false,
+      "summary": "A distraction-free personal journaling web experience crafted to replicate the warmth and tactile feel of writing in a physical diary.",
+      "problem": "Most note-taking apps feel like rigid spreadsheets or sterile text editors, discouraging consistent daily reflection.",
+      "approach": "Designed an intimate, paper-inspired digital interface with persistent local saving, smooth page transitions, and calm typography.",
+      "tradeoff": "Chose minimalist, focused writing flows over bloated formatting toolbars to maximize user retention and habit formation.",
+      "productInsight": "Emotional resonance and micro-interactions drive daily active usage in consumer productivity tools.",
+      "stack": [
+        "Frontend Architecture",
+        "UI/UX Design",
+        "Interaction Design",
+        "State Persistence"
+      ]
+    },
+    {
+      "id": "fitness-gym-frontend",
+      "title": "Fitness & Gym Platform Frontend",
+      "category": "Frontend & Conversion UX",
+      "status": "UI Archive • Rebuilding",
+      "repoUrl": null,
+      "featured": false,
+      "summary": "Modern, high-energy frontend web application built during graduation to showcase training programs, schedules, and membership onboarding.",
+      "problem": "Local fitness centers often rely on cluttered static pages that fail to guide visitors toward trial bookings.",
+      "approach": "Structured clear visual hierarchy, program breakdowns, and friction-free membership inquiry flows.",
+      "tradeoff": "Balanced bold visual presentation with fast load performance and mobile-first responsiveness.",
+      "productInsight": "Clear value propositions and structured user journeys directly improve top-of-funnel conversion.",
+      "stack": [
+        "HTML/CSS",
+        "JavaScript",
+        "Responsive UI",
+        "Conversion Design"
+      ]
+    },
+    {
+      "id": "business-portfolio-web",
+      "title": "Business Portfolio Web Experience",
+      "category": "Web Design & Brand Positioning",
+      "status": "Graduation Milestone",
+      "repoUrl": null,
+      "featured": false,
+      "summary": "First-year graduation project focused on structuring brand identity, service offerings, and client credibility on the web.",
+      "problem": "Translating offline business services into a clear, trustworthy digital storefront.",
+      "approach": "Built a clean multi-section layout emphasizing service clarity, structured navigation, and direct client contact.",
+      "tradeoff": "Kept layout architecture straightforward and accessible for non-technical business stakeholders.",
+      "productInsight": "Foundational exercise in information architecture and translating business goals into user-facing interfaces.",
+      "stack": [
+        "Web Fundamentals",
+        "Information Architecture",
+        "UI Layout"
+      ]
+    }
+  ],
+  "capabilities": {
+    "Analytics & Data": [
+      "Python",
+      "SQL",
+      "R",
+      "Power BI",
+      "Statistical Analysis",
+      "Data Modeling"
+    ],
+    "AI & ML Literacy": [
+      "Machine Learning",
+      "Deep Learning",
+      "Computer Vision",
+      "Model Evaluation",
+      "Explainable AI"
+    ],
+    "Product & Growth": [
+      "UI/UX Design",
+      "Conversion Funnels",
+      "Digital Marketing",
+      "User Psychology",
+      "Product Thinking"
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #0B0D0F;
+  --color-zinc-card: #13161A;
+  --color-zinc-border: #27272A;
+  --color-bronze: #BC9C74;
+  --color-ink-primary: #F4F4F5;
+  --color-ink-muted: #A1A1AA;
+
+  --font-display: 'Outfit', sans-serif;
+  --font-sans: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-obsidian);
+    color: var(--color-ink-primary);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-obsidian);
+    color: var(--color-ink-primary);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+/* Tactile scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-obsidian);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-zinc-border);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-bronze);
+}
+
+/* Tactile bento card surface */
+.bento-card {
+  background-color: var(--color-zinc-card);
+  border: 1px solid var(--color-zinc-border);
+  transition: border-color 180ms ease, transform 180ms ease, background-color 180ms ease;
+}
+
+.bento-card-interactive:hover {
+  border-color: color-mix(in srgb, var(--color-bronze) 55%, var(--color-zinc-border));
+  background-color: #161A1F;
+}
+
+canvas:focus {
+  outline: none;
+}
+
+@media print {
+  body {
+    background-color: #ffffff;
+    color: #111827;
+  }
+}
