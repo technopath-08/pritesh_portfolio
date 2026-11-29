@@ -3,6 +3,7 @@
     "monogram": "PD",
     "name": "Pritesh Kumar Dash",
     "headline": "Data & Product Analyst • AI/ML Enthusiast",
+    "heroTitle": "Turning Data Signals & AI Literacy into Clear Product Decisions.",
     "summary": "Combining an MCA technical foundation with product design instincts, growth marketing experience, and applied ML/DL literacy to turn data signals into user-focused product decisions.",
     "location": "Bhubaneswar, Odisha",
     "education": [
@@ -37,6 +38,12 @@
       "title": "RespiraVision — Chest Abnormality Detection",
       "category": "AI / Deep Learning",
       "status": "Flagship Research",
+      "tier": 1,
+      "pillars": [
+        "Analytics & Data",
+        "AI & ML Literacy",
+        "Product & Growth"
+      ],
       "repoUrl": null,
       "featured": true,
       "summary": "Deep learning computer vision system designed to detect and predict thoracic abnormalities from medical chest imaging.",
@@ -49,13 +56,22 @@
         "Deep Learning",
         "Computer Vision",
         "Model Evaluation"
-      ]
+      ],
+      "stage": {
+        "type": "confidence-simulator",
+        "subtitle": "AI Confidence Threshold (τ) Simulator"
+      }
     },
     {
       "id": "covid19-prototype",
       "title": "COVID-19 Detection Prototype",
       "category": "ML / Healthcare Prototype",
       "status": "Prototype",
+      "tier": 1,
+      "pillars": [
+        "Analytics & Data",
+        "AI & ML Literacy"
+      ],
       "repoUrl": null,
       "featured": false,
       "summary": "Early-stage machine learning classification prototype exploring automated screening signals for COVID-19 detection.",
@@ -68,13 +84,41 @@
         "Machine Learning",
         "Data Preprocessing",
         "Classification"
-      ]
+      ],
+      "stage": {
+        "type": "validation-inspector",
+        "subtitle": "Class-Balance & Triage Validation Inspector",
+        "modes": {
+          "imbalanced": {
+            "label": "Raw Imbalanced Split",
+            "majorityRetention": 92,
+            "minorityRecall": 46,
+            "splitVariance": "High",
+            "overfitRisk": "Elevated",
+            "triageReadiness": "Unstable Cutoff",
+            "note": "Without stratification, baseline models over-index on majority negative samples and mask minority-class misses."
+          },
+          "stratified": {
+            "label": "Stratified Validation",
+            "majorityRetention": 86,
+            "minorityRecall": 84,
+            "splitVariance": "Controlled",
+            "overfitRisk": "Mitigated",
+            "triageReadiness": "Calibrated",
+            "note": "Stratified folds preserve positive-case ratios across splits, stabilizing recall and confidence thresholds."
+          }
+        }
+      }
     },
     {
       "id": "tactile-journaling-app",
       "title": "Tactile Digital Journaling App",
       "category": "Product & UI/UX Design",
       "status": "UI Archive • Rebuilding",
+      "tier": 2,
+      "pillars": [
+        "Product & Growth"
+      ],
       "repoUrl": null,
       "featured": false,
       "summary": "A distraction-free personal journaling web experience crafted to replicate the warmth and tactile feel of writing in a physical diary.",
@@ -87,13 +131,40 @@
         "UI/UX Design",
         "Interaction Design",
         "State Persistence"
-      ]
+      ],
+      "stage": {
+        "type": "diary-stack",
+        "subtitle": "Tactile 3D-Tilted Diary Sheet Stack",
+        "entries": [
+          {
+            "id": "entry-01",
+            "tab": "Entry 01",
+            "date": "Morning Reflection",
+            "mood": "Calm",
+            "prompt": "What signal deserves your full focus today?",
+            "body": "Cleared the workspace before opening any tabs. Writing without a formatting toolbar keeps thoughts continuous and unhurried."
+          },
+          {
+            "id": "entry-02",
+            "tab": "Entry 02",
+            "date": "Evening Review",
+            "mood": "Reflective",
+            "prompt": "One friction removed from today's workflow:",
+            "body": "Auto-saving every line locally removed the fear of losing momentum. Small tactile transitions make returning tomorrow feel natural."
+          }
+        ],
+        "moods": ["Calm", "Focused", "Reflective"]
+      }
     },
     {
       "id": "fitness-gym-frontend",
       "title": "Fitness & Gym Platform Frontend",
       "category": "Frontend & Conversion UX",
       "status": "UI Archive • Rebuilding",
+      "tier": 2,
+      "pillars": [
+        "Product & Growth"
+      ],
       "repoUrl": null,
       "featured": false,
       "summary": "Modern, high-energy frontend web application built during graduation to showcase training programs, schedules, and membership onboarding.",
@@ -106,13 +177,44 @@
         "JavaScript",
         "Responsive UI",
         "Conversion Design"
-      ]
+      ],
+      "stage": {
+        "type": "conversion-funnel",
+        "subtitle": "Membership Conversion Funnel",
+        "steps": [
+          {
+            "id": "landing",
+            "step": "01",
+            "title": "Landing Visit",
+            "focus": "Clear Value Proposition",
+            "highlight": "Replaces cluttered hero banners with scannable training outcomes and immediate mobile-first visual hierarchy."
+          },
+          {
+            "id": "program",
+            "step": "02",
+            "title": "Program Match",
+            "focus": "Structured Track Clarity",
+            "highlight": "Groups strength, conditioning, and schedule tracks into digestible cards so prospects self-select without guesswork."
+          },
+          {
+            "id": "booking",
+            "step": "03",
+            "title": "Trial Booking",
+            "focus": "Friction-Free Inquiry",
+            "highlight": "Streamlines membership onboarding into a short intent-first booking step that converts high-intent visitors."
+          }
+        ]
+      }
     },
     {
       "id": "business-portfolio-web",
       "title": "Business Portfolio Web Experience",
       "category": "Web Design & Brand Positioning",
       "status": "Graduation Milestone",
+      "tier": 2,
+      "pillars": [
+        "Product & Growth"
+      ],
       "repoUrl": null,
       "featured": false,
       "summary": "First-year graduation project focused on structuring brand identity, service offerings, and client credibility on the web.",
@@ -124,7 +226,34 @@
         "Web Fundamentals",
         "Information Architecture",
         "UI Layout"
-      ]
+      ],
+      "stage": {
+        "type": "ia-stack",
+        "subtitle": "3-Layer Information Architecture Stack",
+        "layers": [
+          {
+            "id": "brand",
+            "layer": "Layer 01",
+            "title": "Brand Identity",
+            "role": "Trust & Positioning",
+            "detail": "Establishes clear business credibility above the fold with cohesive visual hierarchy and accessible navigation."
+          },
+          {
+            "id": "services",
+            "layer": "Layer 02",
+            "title": "Service Matrix",
+            "role": "Offering Clarity",
+            "detail": "Translates offline capabilities into structured service blocks tailored for non-technical client evaluation."
+          },
+          {
+            "id": "inquiry",
+            "layer": "Layer 03",
+            "title": "Client Inquiry Flow",
+            "role": "Direct Contact Path",
+            "detail": "Connects service discovery directly to low-friction contact touchpoints without dead-end pages."
+          }
+        ]
+      }
     }
   ],
   "capabilities": {
